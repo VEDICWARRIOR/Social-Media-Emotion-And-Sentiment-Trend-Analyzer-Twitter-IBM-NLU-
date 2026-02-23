@@ -1,0 +1,6 @@
+ibm-watson
+ibm-cloud-sdk-core
+pandas
+python-dotenv
+matplotlib
+numpy
