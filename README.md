@@ -17,7 +17,7 @@ ______________________________________
 
 ## Project Structure ##
 
--pro1.py, for Data collection + NLU analysis + CSV creation
+-Project.py, for data collection + NLU analysis + CSV creation
 
 -dashboard.py, for StreamLit Visualization
 
@@ -42,9 +42,15 @@ ______________________________________
 
 ## Installation ##
 
-'pip install -r requirements.txt' for installing all the dependencies 
+```bash
+pip install -r requirements.txt
+```
+
 or
-'pip install tweepy ibm-watson python-dotenv pandas matplotlib streamlit'
+
+```bash
+pip install tweepy ibm-watson python-dotenv pandas matplotlib streamlit
+```
 
 ______________________________________
 
@@ -58,8 +64,17 @@ ______________________________________
 
 ## How To Run ##
 
--run the analysis file(first file) to generate the csv file.
--run the dashboard file by executing'streamlit run dashboard.py' in the terminal to see the output.
+Run the analysis file first to generate the CSV file:
+
+```bash
+python Project.py
+```
+
+Then run the dashboard:
+
+```bash
+streamlit run dashboard.py
+```
 
 ______________________________________
 
